@@ -16,3 +16,7 @@ dist/
 
 # PDFs gerados pelo app
 *.pdf
+
+# Testes e lint
+.pytest_cache/
+.ruff_cache/
