@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# Empacotamento
+build/
+dist/
+*.spec
+*.icns
+*.iconset/
+
+# macOS
+.DS_Store
+
+# PDFs gerados pelo app
+*.pdf
